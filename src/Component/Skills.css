@@ -1,0 +1,189 @@
+
+/* .skill{
+    height: 550px;
+    width: 100%;
+    background-color:  #012b2b;
+}
+.skill1{
+    display: flex;
+    margin-left: 180px;
+    margin-top: 40px;
+}
+.skl{
+    height: 130px;
+    width: 20%;
+    background-color: #012b2b;
+    border: 1 px solid bisque;
+ border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  
+}
+.skl1{
+    height: 130px;
+    width: 20%;
+    background-color: #012b2b;
+    border: 1px solid bisque;
+    margin-left: 100px;
+ border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+.skl2{
+    height: 130px;
+    width: 20%;
+    background-color: #012b2b;
+    
+ margin-left: 100px;
+ border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+.imgl{
+    height: 70px;
+    padding-left: 80px;
+    padding-top: 10px;
+}
+.psk{
+    padding-left: 70px;
+    padding-top: 10px;
+    font-weight: bold;
+   color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.psk1{
+    padding-left: 70px;
+    padding-top: 10px;
+    font-weight: bold;
+   color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+}
+.psk2{
+    padding-left: 80px;
+    padding-top: 10px;
+    font-weight: bold;
+    color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+}
+.pl{
+    padding-left: 65px;
+   color: bisque;
+
+}
+
+.pl2{
+    padding-left: 67px;
+   color: bisque;
+
+}
+.pl3{
+    padding-left: 45px;
+   color: bisque;
+}
+.skill2{
+   display: flex;
+    margin-left: 78px;
+    margin-top: 40px;
+    
+}
+.skill21{
+     height: 130px;
+    width: 18.5%;
+    background-color: #012b2b;
+    border: 1px solid bisque;
+ border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  margin-left: 100px;
+  color: bisque;
+}
+.skill22{
+     height: 130px;
+    width: 18.5%;
+    background-color: #012b2b;
+    border: 1 px solid bisque;
+ border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  margin-left: 100px;
+  color: bisque;
+}
+.skill23{
+     height: 130px;
+    width: 18.5%;
+    background-color: #012b2b;
+    border: 1px solid bisque;
+ border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  margin-left: 100px;
+  align-items:  center;
+  color: bisque;
+}
+.image{
+    height: 70px;
+    margin-left: 55px;
+}  */
+
+
+
+
+
+
+
+
+
+
+/* 
+
+
+.skills-section {
+  background-color: #012b2b;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.skills-title {
+  color: bisque;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.skills-subtitle {
+  color: #d6d6d6;
+  font-size: 16px;
+  margin-bottom: 50px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.skill-card {
+  background-color: bisque;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.35);
+}
+
+.skill-card img {
+  margin-bottom: 15px;
+}
+
+.skill-card h4 {
+  color: #012b2b;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.skill-card p {
+  color: #012b2b;
+  font-size: 14px;
+} */

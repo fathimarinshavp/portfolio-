@@ -1,0 +1,11 @@
+.about{
+  height: 550px;
+  width: 100%;
+  background-color: #012b2b;
+  padding-top: 50px;
+ 
+}
+.about1{
+
+  display: flex;
+}
